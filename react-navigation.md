@@ -103,3 +103,14 @@ function App() {
 
 export default App;
 ```
+
+## 페이지 타이틀 설정
+```jsx
+...
+<Stack.Screen
+  name="Home"
+  component={HomeScreen}
+  options={{ title: 'Overview' }}
+/>
+...
+```

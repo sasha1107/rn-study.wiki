@@ -104,7 +104,7 @@ function App() {
 export default App;
 ```
 
-## 페이지 타이틀 설정
+## 페이지 타이틀 설정 ([`dca5b34 `](https://github.com/sasha1107/rn-counter/commit/dca5b3431815dbeb9f991d4d29f8c2d7e4dd596a))
 ```jsx
 ...
 <Stack.Screen

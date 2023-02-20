@@ -114,3 +114,9 @@ export default App;
 />
 ...
 ```
+
+# [Moving between screens(화면 간 이동)](https://reactnavigation.org/docs/navigating)([`ff349ab `](https://github.com/sasha1107/rn-counter/commit/ff349ab94fb5124047176eaa16bbf5431f5f14d3))
+- 웹 브라우저에서는 다음과 같다
+```html
+<a href="details.html">Go to Details</a>
+```

@@ -137,3 +137,33 @@ export default App;
 ```
 
 # [Passing parameters to routes](https://reactnavigation.org/docs/params)([`b8001e5`](https://github.com/sasha1107/rn-counter/commit/b8001e54ef2021a5282d1937afd5df2d6623aabd))
+```jsx
+onPress={() => {
+    /* 1. Navigate to the Details route with params */
+    navigation.navigate('Details', {
+        itemId: 86,
+        otherParam: 'anything you want here',
+    });
+}}
+```
+
+```jsx
+function DetailsScreen({ route, navigation }) {
+  const { itemId, otherParam } = route.params;
+
+  return (
+    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
+      <Text>Details Screen</Text>
+      <Text>itemId: {JSON.stringify(itemId)}</Text>
+      <Text>otherParam: {JSON.stringify(otherParam)}</Text>
+      <Button
+        title="Go to Details... again"
+        onPress={() =>
+          navigation.push('Details', {
+            itemId: Math.floor(Math.random() * 100),
+          })
+        }
+      />
+      <Button title="Go to Home" onPress={() => navigation.navigate('Home')} />
+      <Button title="Go back" onPress={() => navigation.goBack()} />
+```

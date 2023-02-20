@@ -90,6 +90,7 @@ const Stack = createNativeStackNavigator();
 function App() {
   return (
     <NavigationContainer>
+      // initialRouteName 초기 렌더링 화면 설정(Home)
       <Stack.Navigator initialRouteName="Home">
         <Stack.Screen name="Home" component={HomeScreen} />
         // >>>>> 추가

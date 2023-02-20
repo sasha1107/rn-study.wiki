@@ -20,5 +20,85 @@ export default function App() {
     </NavigationContainer>
   );
 }
+```
 
+# [Hello React Navigation](https://reactnavigation.org/docs/hello-react-navigation)
+```bash
+npm install @react-navigation/native-stack
+```
+## Creating a native stack navigator (`createNativeStackNavigator`)
+- App,js를 다음과 같이 수정
+```jsx
+// In App.js in a new project
+
+import * as React from 'react';
+import { View, Text } from 'react-native';
+import { NavigationContainer } from '@react-navigation/native';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+
+function HomeScreen() {
+  return (
+    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
+      <Text>Home Screen</Text>
+    </View>
+  );
+}
+
+const Stack = createNativeStackNavigator();
+
+function App() {
+  return (
+    <NavigationContainer>
+      <Stack.Navigator>
+        <Stack.Screen name="Home" component={HomeScreen} />
+      </Stack.Navigator>
+    </NavigationContainer>
+  );
+}
+
+export default App;
+```
+
+## DetailScreen 페이지 추가하고 Stack에도 추가
+```jsx
+// In App.js in a new project
+
+import * as React from 'react';
+import { View, Text } from 'react-native';
+import { NavigationContainer } from '@react-navigation/native';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+
+function HomeScreen() {
+  return (
+    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
+      <Text>Home Screen</Text>
+    </View>
+  );
+}
+// >>>>> 추가
+function DetailsScreen() {
+  return (
+    <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
+      <Text>Details Screen</Text>
+    </View>
+  );
+}
+// <<<<<
+
+const Stack = createNativeStackNavigator();
+
+function App() {
+  return (
+    <NavigationContainer>
+      <Stack.Navigator initialRouteName="Home">
+        <Stack.Screen name="Home" component={HomeScreen} />
+        // >>>>> 추가
+        <Stack.Screen name="Details" component={DetailsScreen} />
+        // <<<<<
+      </Stack.Navigator>
+    </NavigationContainer>
+  );
+}
+
+export default App;
 ```

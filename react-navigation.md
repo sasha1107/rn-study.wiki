@@ -168,4 +168,4 @@ function DetailsScreen({ route, navigation }) {
       <Button title="Go back" onPress={() => navigation.goBack()} />
 ```
 
-## [Passing params to a previous screen](https://reactnavigation.org/docs/params#passing-params-to-a-previous-screen)([`6c6de6a`](https://github.com/sasha1107/rn-counter/commit/6c6de6a00df166e3814d6dc1d80cde00996c8020))
+## [Passing params to a previous screen(매개변수를 이전 화면으로 전달)](https://reactnavigation.org/docs/params#passing-params-to-a-previous-screen)([`6c6de6a`](https://github.com/sasha1107/rn-counter/commit/6c6de6a00df166e3814d6dc1d80cde00996c8020))

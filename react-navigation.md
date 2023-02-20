@@ -120,5 +120,20 @@ export default App;
 ```html
 <a href="details.html">Go to Details</a>
 ```
+```jsx
+<Button
+    title="Go to Details"
+    onPress={() => navigation.navigate('Details')}
+/>
+```
+
+```jsx
+<Button
+    title="Go to Details... again"
+    onPress={() => navigation.push('Details')}
+/>
+<Button title="Go to Home" onPress={() => navigation.navigate('Home')} />
+<Button title="Go back" onPress={() => navigation.goBack()} />
+```
 
 # [Passing parameters to routes](https://reactnavigation.org/docs/params)([`b8001e5`](https://github.com/sasha1107/rn-counter/commit/b8001e54ef2021a5282d1937afd5df2d6623aabd))

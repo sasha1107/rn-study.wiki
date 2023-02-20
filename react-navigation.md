@@ -8,7 +8,7 @@ npm install @react-navigation/native
 npx expo install react-native-screens react-native-safe-area-context
 ```
 
-- App.js 코드 수정
+- App.js 코드 수정 ([`dff3584`](https://github.com/sasha1107/rn-counter/commit/dff3584caa1948d22535e6bc44138236afdc19ed))
 ```jsx
 import * as React from 'react';
 import { NavigationContainer } from '@react-navigation/native';

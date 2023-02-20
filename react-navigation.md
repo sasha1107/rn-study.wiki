@@ -59,7 +59,7 @@ function App() {
 export default App;
 ```
 
-## DetailScreen 페이지 추가하고 Stack에도 추가
+## DetailScreen 페이지 추가하고 Stack에도 추가 ([`892ced3`](https://github.com/sasha1107/rn-counter/commit/892ced352316ac94c920b54bd34345ae751fd5ec#diff-bb3c2be196d822666b015f68a09e3e4c4898de823fa3b1c99d2e6c8d0cdaa570))
 ```jsx
 // In App.js in a new project
 

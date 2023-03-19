@@ -169,3 +169,56 @@ function DetailsScreen({ route, navigation }) {
 ```
 
 ## [Passing params to a previous screen(매개변수를 이전 화면으로 전달)](https://reactnavigation.org/docs/params#passing-params-to-a-previous-screen)([`6c6de6a`](https://github.com/sasha1107/rn-counter/commit/6c6de6a00df166e3814d6dc1d80cde00996c8020))
+
+
+# Header 스타일 변경하기
+```tsx
+// App.tsx
+import * as React from 'react';
+import { NavigationContainer } from '@react-navigation/native';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { HomeScreen } from './src/pages/Home';
+
+const Stack = createNativeStackNavigator();
+
+function App() {
+    return (
+        <NavigationContainer>
+            <Stack.Navigator initialRouteName='Home'>
+                <Stack.Screen
+                    name='Home'
+                    component={HomeScreen}
+                    options={{ title: 'HOME' }}
+                />
+            </Stack.Navigator>
+        </NavigationContainer>
+    );
+}
+
+```
+```tsx
+// Home.tsx
+
+import * as React from 'react';
+
+export function HomeScreen({ navigation, route }: { navigation: any; route: any }) {
+    const headerStyle = () => {
+        navigation.setOptions({
+            headerStyle: {
+                backgroundColor: 'blue'
+            },
+            headerTintColor: 'yellow',
+            headerTitleStyles: {
+                fontWeight: 'bold',
+                color: 'green'
+            }
+        })
+    }
+    
+    headerStyle();
+
+    return (
+        // ... 
+    );
+}
+```
